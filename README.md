@@ -75,8 +75,9 @@
 <h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs & Aᴄᴛɪᴠɪᴛʏ 📊</h2>
 
 <div align="center">
-  <img src="./github-metrics.svg" width="90%" alt="GitHub Metrics" />
+  <img src="./github-metrics.svg" width="55%" alt="GitHub Metrics" />
 </div>
+
 <br />
 
 <div align="center">
