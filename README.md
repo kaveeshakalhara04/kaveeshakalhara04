@@ -28,28 +28,31 @@
 
 ---
 
-<!--3D Rotating Tech Stack Globe + Current Focus & Projects (Side by Side Layout)-->       
+<!--3D Rotating Tech Stack Globe + Current Focus & Projects (2-Column Table Layout)-->       
 <h2 align="center">🛠️ Tᴇᴄʜ Sᴛᴀᴄᴋ & Fᴇᴀᴛᴜʀᴇᴅ Wᴏʀᴋ 🛠️</h2> 
 
-<div align="left">
-  <img align="left" width="42%" src="./tech-globe.gif" alt="3D Rotating Tech Stack" />
-</div>
-
-<h3 align="left">🚀 Current Learning & Focus</h3>
-<ul align="left">
-  <li>Deepening my knowledge in <b>Computer Vision (YOLO / OpenCV)</b> and real-time ALPR systems.</li>
-  <li>Building scalable full-stack web architectures with <b>Node.js, Express, React, and SQL Server</b>.</li>
-  <li>Creating cohesive visual identities, custom desktop themes, and UI/UX assets for open-source projects.</li>
-</ul>
-  
-<h3 align="left">📌 Featured Projects</h3>
-<ul align="left">
-  <li><a href="https://github.com/kaveeshakalhara04/Zero_mobile_voice_controler">🎙️ <b>Zer0 Voice Controller:</b> Offline Android voice assistant powered by Vosk STT & Accessibility Services</a></li>
-  <li><a href="https://github.com/kaveeshakalhara04">🚦 <b>TRAFFIX CENTRAL:</b> Smart Traffic Management System with Vehicle ANPR & license demerit auditing</a></li>
-  <li><a href="https://github.com/kaveeshakalhara04">🅿️ <b>EAZYPARK:</b> IoT & Computer Vision Smart Parking System with Python ALPR & Kotlin Android App</a></li>
-  <li><a href="https://github.com/kaveeshakalhara04/cham-linux">🎨 <b>Cham Linux (UI & Brand Contributor):</b> Designed the official logo, custom wallpapers, and desktop visual theme</a></li>
-</ul>
-<br clear="both" />
+<table width="100%">
+  <tr>
+    <td width="45%" align="center" valign="middle">
+      <img src="./tech-globe.gif" width="100%" alt="3D Rotating Tech Stack" />
+    </td>
+    <td width="55%" valign="top">
+      <h3>🚀 Current Learning & Focus</h3>
+      <ul>
+        <li>Deepening my knowledge in <b>Computer Vision (YOLO / OpenCV)</b> and real-time ALPR systems.</li>
+        <li>Building scalable full-stack web architectures with <b>Node.js, Express, React, and SQL Server</b>.</li>
+        <li>Creating cohesive visual identities, custom desktop themes, and UI/UX assets for open-source projects.</li>
+      </ul>
+      <h3>📌 Featured Projects</h3>
+      <ul>
+        <li><a href="https://github.com/kaveeshakalhara04/Zero_mobile_voice_controler">🎙️ <b>Zer0 Voice Controller:</b> Offline Android voice assistant powered by Vosk STT & Accessibility Services</a></li>
+        <li><a href="https://github.com/kaveeshakalhara04">🚦 <b>TRAFFIX CENTRAL:</b> Smart Traffic Management System with Vehicle ANPR & license demerit auditing</a></li>
+        <li><a href="https://github.com/kaveeshakalhara04">🅿️ <b>EAZYPARK:</b> IoT & Computer Vision Smart Parking System with Python ALPR & Kotlin Android App</a></li>
+        <li><a href="https://github.com/kaveeshakalhara04/cham-linux">🎨 <b>Cham Linux (UI & Brand Contributor):</b> Designed the official logo, custom wallpapers, and desktop visual theme</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 <br />
 
 ---
@@ -68,7 +71,7 @@
 </p>
 <br />
 
-<!--Github stats Table (Fixed Working URLs)--> 
+<!--Github stats Table--> 
 <h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
 
 <table width="100%">
@@ -111,7 +114,7 @@
 </table>
 <br />
 
-<!--Animated Contribution Graph (Fixed Working URL)-->
+<!--Animated Contribution Graph-->
 <h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
 <div align="center">
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=kaveeshakalhara04&bg_color=061426&color=ffffff&line=00d2ff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" />
@@ -119,7 +122,7 @@
 
 ---
 
-<!--Dynamic Quote card (Fixed Working URL)--> 
+<!--Dynamic Quote card--> 
 <h2 align="center">🌟 Tʜᴏᴜɢʜᴛ ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
 <p align="center">
     <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Quote">
