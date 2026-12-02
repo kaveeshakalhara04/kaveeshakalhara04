@@ -1,15 +1,16 @@
 <!--Banner-->
 ![Kaveesha Kalhara Banner Image](./banner.png)
 
-<!--Right Side Coding GIF-->
+<!--Right Side Animated Mascot/Developer Character-->
 <div>
-  <img align="right" width="38%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation">
+  <img align="right" width="38%" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Developer Animation">
 </div>
 
-<!--Header Name-->
+<!--Header Name & Animated Typing Subtitle-->
 # <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> ɪ'ᴍ ᴋᴀᴠᴇᴇsʜᴀ ᴋᴀʟʜᴀʀᴀ! 
-*Full-Stack Developer • IoT & Computer Vision Enthusiast • Linux Customizer*
-<br /> 
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00D2FF&vCenter=true&width=500&lines=Full-Stack+Web+Developer;IoT+%26+Computer+Vision+Enthusiast;Linux+Customizer+(Cham+Linux);Graphic+%26+UI%2FUX+Designer" alt="Typing SVG" />
+</p>
 
 <!--Start Intro-->               
 <p align="left">I am an ICT Undergraduate at the University of Sri Jayewardenepura with a huge passion for Full-Stack Web Development, Embedded IoT (ESP32), Computer Vision (YOLO / ALPR), Android Apps, and Linux System Customization.</p>
@@ -29,13 +30,10 @@
 
 ---
 
-<!--Languages and Tools Section-->       
-<h2 align="center">🛠️ Tᴇᴄʜ Sᴛᴀᴄᴋ & Cᴜʀʀᴇɴᴛ Fᴏᴄᴜs 🛠️</h2> 
+<!--Animated 3D Tech Stack Sphere + Current Focus & Projects (Side by Side Layout)-->       
+<h2 align="center">🛠️ Tᴇᴄʜ Sᴛᴀᴄᴋ & Fᴇᴀᴛᴜʀᴇᴅ Wᴏʀᴋ 🛠️</h2> 
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,cs,java,kotlin,bash,nodejs,express,react,dotnet,androidstudio,mysql,linux,git,docker,arduino,opencv,ps,ai&perline=10" alt="Tech Stack" />
-</p>
-<br />
+<img align="left" width="42%" src="https://github-readme-tech-stack.vercel.app/api/cards?title=Tech%20Stack&align=center&titleAlign=center&theme=tokyonight&bg=%23061426&border=%2300d2ff&lineCount=4&line1=javascript,python,csharp,java,kotlin;&line2=nodejs,express,react,dotnet,androidstudio;&line3=mysql,microsoftsqlserver,linux,git,docker;&line4=arduino,opencv,photoshop,illustrator;" alt="Animated Tech Stack" />
 
 <h3 align="left">🚀 Current Learning & Focus</h3>
 <ul align="left">
@@ -51,12 +49,13 @@
   <li><a href="https://github.com/kaveeshakalhara04">🚦 <b>TRAFFIX CENTRAL:</b> Smart Traffic Management System with Vehicle ANPR & license demerit auditing</a></li>
   <li><a href="https://github.com/kaveeshakalhara04">🅿️ <b>EAZYPARK:</b> IoT & Computer Vision Smart Parking System with Python ALPR & Kotlin Android App</a></li>
 </ul>
+<br clear="both" />
 <br />
 
 ---
 
-<!--Trophies Section-->   
-<h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
+<!--Trophies & Achievements Section-->   
+<h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs & Aᴄʜɪᴇᴠᴇᴍᴇɴᴛs 🏆</h2>
 <p align="center">
   <a href="https://github.com/kaveeshakalhara04">
     <picture>
@@ -66,15 +65,6 @@
     </picture>
   </a>
 </p>
-<br />
-
-<!--Github stats Table--> 
-<h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
-
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/kaveeshakalhara04">
-          <img align="center" src="
+<p align="center">
+  <a href="https://github.com/kaveeshakalhara04">
+    <img src="
