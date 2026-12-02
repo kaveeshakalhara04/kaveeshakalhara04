@@ -1,5 +1,4 @@
-<!--Banner-->
-![Kaveesha Kalhara Banner Image](./banner.png)
+
 
 <!--Right Side Animated Developer Character-->
 <div>
@@ -29,11 +28,11 @@
 
 ---
 
-<!--Tech Stack + Current Focus & Projects (Side by Side Layout)-->       
+<!--3D Rotating Tech Stack Globe + Current Focus & Projects (Side by Side Layout)-->       
 <h2 align="center">🛠️ Tᴇᴄʜ Sᴛᴀᴄᴋ & Fᴇᴀᴛᴜʀᴇᴅ Wᴏʀᴋ 🛠️</h2> 
 
 <div align="left">
-  <img align="left" width="40%" src="https://skillicons.dev/icons?i=js,python,cs,java,kotlin,bash,nodejs,express,react,dotnet,androidstudio,mysql,linux,git,docker,arduino,opencv,ps,ai,vscode&perline=5" alt="Tech Stack" />
+  <img align="left" width="42%" src="./tech-globe.gif" alt="3D Rotating Tech Stack" />
 </div>
 
 <h3 align="left">🚀 Current Learning & Focus</h3>
@@ -59,11 +58,7 @@
 <h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs & Aᴄʜɪᴇᴠᴇᴍᴇɴᴛs 🏆</h2>
 <p align="center">
   <a href="https://github.com/kaveeshakalhara04">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=kaveeshakalhara04&no-bg=true&row=1&column=6&margin-w=15&margin-h=15&theme=tokyonight">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=kaveeshakalhara04&no-bg=true&row=1&column=6&margin-w=15&margin-h=15">
-      <img alt="GitHub Trophies" src="https://github-profile-trophy-ruddy.vercel.app/?username=kaveeshakalhara04&no-bg=true&no-frame=true&row=1&column=6&margin-w=15&margin-h=15">
-    </picture>
+    <img alt="GitHub Trophies" src="https://github-profile-trophy.vercel.app/?username=kaveeshakalhara04&theme=tokyonight&no-bg=true&no-frame=true&row=1&column=6&margin-w=15&margin-h=15">
   </a>
 </p>
 <p align="center">
@@ -73,7 +68,7 @@
 </p>
 <br />
 
-<!--Github stats Table--> 
+<!--Github stats Table (Fixed Working URLs)--> 
 <h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
 
 <table width="100%">
@@ -82,7 +77,7 @@
       <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
       <p align="center">
         <a href="https://github.com/kaveeshakalhara04">
-          <img align="center" src="https://github-readme-stats-xi-seven-23.vercel.app/api?username=kaveeshakalhara04&count_private=true&show_icons=true&theme=tokyonight&bg_color=0,061426,0a2540&title_color=00d2ff&text_color=ffffff&icon_color=00d2ff&rank_icon=github" alt="GitHub Stats" />
+          <img align="center" src="https://github-readme-stats.vercel.app/api?username=kaveeshakalhara04&show_icons=true&count_private=true&theme=tokyonight&bg_color=061426&title_color=00d2ff&text_color=ffffff&icon_color=00d2ff&hide_border=true" alt="GitHub Stats" />
         </a>
       </p>
     </td>
@@ -90,7 +85,7 @@
       <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
       <p align="center">
         <a href="https://github.com/kaveeshakalhara04">
-          <img align="center" src="https://github-readme-streak-stats-mu-flame.vercel.app/?user=kaveeshakalhara04&theme=tokyonight&background=0,061426,0a2540&fire=00d2ff&ring=00d2ff&sideNums=ffffff&sideLabels=ffffff&dates=00d2ff&currStreakNum=ffffff" alt="Streak Stats" />
+          <img align="center" src="https://streak-stats.demolab.com?user=kaveeshakalhara04&theme=tokyonight&background=061426&fire=00d2ff&ring=00d2ff&sideNums=ffffff&sideLabels=ffffff&dates=00d2ff&currStreakNum=ffffff&hide_border=true" alt="Streak Stats" />
         </a>
       </p>
     </td>
@@ -100,7 +95,7 @@
       <h3 align="center"><strong>Pɪɴɴᴇᴅ Pʀᴏᴊᴇᴄᴛ</strong></h3>
       <p align="center">
         <a href="https://github.com/kaveeshakalhara04/Zero_mobile_voice_controler">
-          <img align="center" width="470" src="https://github-readme-stats-xi-seven-23.vercel.app/api/pin/?username=kaveeshakalhara04&repo=Zero_mobile_voice_controler&theme=tokyonight&show_owner=true&bg_color=0,061426,0a2540&title_color=00d2ff&text_color=ffffff&icon_color=00d2ff" alt="Zero Voice Controller" />
+          <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=kaveeshakalhara04&repo=Zero_mobile_voice_controler&theme=tokyonight&bg_color=061426&title_color=00d2ff&text_color=ffffff&icon_color=00d2ff&hide_border=true" alt="Zero Voice Controller" />
         </a>
       </p>
     </td>
@@ -108,7 +103,7 @@
       <h3 align="center"><strong>Tᴏᴘ Lᴀɴɢᴜᴀɢᴇs</strong></h3>
       <p align="center">
         <a href="https://github.com/kaveeshakalhara04">
-          <img align="center" src="https://github-readme-stats-xi-seven-23.vercel.app/api/top-langs/?username=kaveeshakalhara04&layout=compact&theme=tokyonight&bg_color=0,061426,0a2540&title_color=00d2ff&text_color=ffffff" alt="Top Languages" />
+          <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaveeshakalhara04&layout=compact&theme=tokyonight&bg_color=061426&title_color=00d2ff&text_color=ffffff&hide_border=true" alt="Top Languages" />
         </a>
       </p>
     </td>
@@ -116,18 +111,18 @@
 </table>
 <br />
 
-<!--Animated Contribution Graph-->
+<!--Animated Contribution Graph (Fixed Working URL)-->
 <h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
 <div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=kaveeshakalhara04&bg_color=061426&color=ffffff&line=00d2ff&point=ffffff&area=true&hide_border=true" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=kaveeshakalhara04&bg_color=061426&color=ffffff&line=00d2ff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" />
 </div>
 
 ---
 
-<!--Dynamic Quote card--> 
+<!--Dynamic Quote card (Fixed Working URL)--> 
 <h2 align="center">🌟 Tʜᴏᴜɢʜᴛ ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?theme=dark&bg_color=061426&author_color=00d2ff&accent_color=00d2ff" alt="Daily Quote">
+    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Quote">
 </p>
 
 ---
