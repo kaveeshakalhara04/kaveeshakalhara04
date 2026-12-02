@@ -1,83 +1,80 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:061426,100:00d2ff&height=200&section=header&text=Kaveesha%20Kalhara&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20|%20IoT%20%26%20Computer%20Vision%20|%20Linux%20%26%20UI%2FUX&descAlignY=60&descSize=18" width="100%" />
+<!--Banner-->
+![Kaveesha Kalhara Banner Image](./banner.png)
+
+<!--Right Side Coding GIF-->
+<div>
+  <img align="right" width="38%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation">
 </div>
 
-<h3 align="center">Hi there, I'm Kaveesha Kalhara 👋</h3>
-<p align="center">
-  ICT Undergraduate at University of Sri Jayewardenepura | Building Smart IoT, Computer Vision & Full-Stack Solutions
-</p>
+<!--Header Name-->
+# <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> ɪ'ᴍ ᴋᴀᴠᴇᴇsʜᴀ ᴋᴀʟʜᴀʀᴀ! 
+*Full-Stack Developer • IoT & Computer Vision Enthusiast • Linux Customizer*
+<br /> 
 
----
+<!--Start Intro-->               
+<p align="left">I am an ICT Undergraduate at the University of Sri Jayewardenepura with a huge passion for Full-Stack Web Development, Embedded IoT (ESP32), Computer Vision (YOLO / ALPR), Android Apps, and Linux System Customization.</p>
 
-### 🚀 About Me
 - 🎓 Pursuing **BICT (Hons)** at Faculty of Technology, **University of Sri Jayewardenepura**
-- 💻 Experienced in **Full-Stack Web Development**, **Android Apps (Kotlin)**, **C# Desktop Systems**, and **Embedded IoT (ESP32)**
-- 🐧 Customizing Ubuntu-based Linux environments (**Cham Linux**) & exploring **Computer Vision (YOLO / ALPR)**
+- 🌱 Currently exploring advanced **Computer Vision**, **Machine Learning**, and **Cloud Architecture**
+- 🐧 Building and customizing Ubuntu-based Linux workstations (**Cham Linux**)
+- 💻 Developing **Full-Stack Web Apps**, **Kotlin Android Apps**, and **C# Desktop Systems**
 - 🎨 Freelance **Graphic & UI/UX Designer** (Adobe Photoshop & Illustrator)
-- ⚡ Fun fact: I love Linux rice/customization, electric guitar, and gaming!
+- ⚡ Fun fact: I love Linux ricing, electric guitar, and gaming!
+<!--End Intro-->
 
----
-
-### 🛠️ Languages & Tech Stack
-
-**Programming Languages:**
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-</p>
-
-**Frameworks, Databases & Hardware:**
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/ESP32_%2F_Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV_%2F_YOLO-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-</p>
-
-**Tools & Design:**
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white" />
-  <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobe-illustrator&logoColor=white" />
+<!--Profile Count Badge-->
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=kaveeshakalhara04&label=Profile%20views&color=00b4d8&style=for-the-badge&logo=star" alt="kaveeshakalhara04" style="padding-right:20px;" />
 </p>
 
 ---
 
-### 📌 Featured Projects
-- **[Cham Linux](https://github.com/kaveeshakalhara04/cham-linux)** — An Ubuntu-based experimental Linux workstation with custom Cham desktop branding, Plymouth boot animations, and diagnostics *(Shell / Linux)*
-- **[Zer0 Voice Controller](https://github.com/kaveeshakalhara04/Zero_mobile_voice_controler)** — Offline Android voice assistant powered by Vosk speech-to-text and Accessibility Services *(Kotlin)*
-- **[TRAFFIX CENTRAL](https://github.com/kaveeshakalhara04)** — Smart Traffic Management System with Vehicle ANPR scanning, license demerit auditing, and stolen vehicle alerts *(Node.js, Express, MS SQL Server)*
-- **[EAZYPARK](https://github.com/kaveeshakalhara04)** — IoT & Computer Vision Smart Parking System featuring Python ALPR backend, web dashboard, and native Kotlin Android app
+<!--Languages and Tools Section-->       
+<h2 align="center">🛠️ Tᴇᴄʜ Sᴛᴀᴄᴋ & Cᴜʀʀᴇɴᴛ Fᴏᴄᴜs 🛠️</h2> 
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,python,cs,java,kotlin,bash,nodejs,express,react,dotnet,androidstudio,mysql,linux,git,docker,arduino,opencv,ps,ai&perline=10" alt="Tech Stack" />
+</p>
+<br />
+
+<h3 align="left">🚀 Current Learning & Focus</h3>
+<ul align="left">
+  <li>Deepening my knowledge in <b>Computer Vision (YOLO / OpenCV)</b> and real-time ALPR systems.</li>
+  <li>Building scalable full-stack web architectures with <b>Node.js, Express, React, and SQL Server</b>.</li>
+  <li>Customizing desktop environments, Plymouth boot themes, and system diagnostics in <b>Cham Linux</b>.</li>
+</ul>
+  
+<h3 align="left">📌 Featured Projects</h3>
+<ul align="left">
+  <li><a href="https://github.com/kaveeshakalhara04/cham-linux">🐧 <b>Cham Linux:</b> Ubuntu-based experimental Linux workstation with custom desktop & diagnostics</a></li>
+  <li><a href="https://github.com/kaveeshakalhara04/Zero_mobile_voice_controler">🎙️ <b>Zer0 Voice Controller:</b> Offline Android voice assistant powered by Vosk STT & Accessibility Services</a></li>
+  <li><a href="https://github.com/kaveeshakalhara04">🚦 <b>TRAFFIX CENTRAL:</b> Smart Traffic Management System with Vehicle ANPR & license demerit auditing</a></li>
+  <li><a href="https://github.com/kaveeshakalhara04">🅿️ <b>EAZYPARK:</b> IoT & Computer Vision Smart Parking System with Python ALPR & Kotlin Android App</a></li>
+</ul>
+<br />
 
 ---
 
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=kaveeshakalhara04&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaveeshakalhara04&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=kaveeshakalhara04&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
-### 🌐 Connect With Me
-<p>
-  <a href="mailto:kaveeshakalhara81@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<!--Trophies Section-->   
+<h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
+<p align="center">
+  <a href="https://github.com/kaveeshakalhara04">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=kaveeshakalhara04&no-bg=true&row=1&column=6&margin-w=15&margin-h=15&theme=tokyonight">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=kaveeshakalhara04&no-bg=true&row=1&column=6&margin-w=15&margin-h=15">
+      <img alt="GitHub Trophies" src="https://github-profile-trophy-ruddy.vercel.app/?username=kaveeshakalhara04&no-bg=true&no-frame=true&row=1&column=6&margin-w=15&margin-h=15">
+    </picture>
   </a>
 </p>
+<br />
+
+<!--Github stats Table--> 
+<h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
+
+<table width="100%">
+  <tr>
+    <td width="50%">
+      <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
+      <p align="center">
+        <a href="https://github.com/kaveeshakalhara04">
+          <img align="center" src="
