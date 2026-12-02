@@ -1,5 +1,3 @@
-
-
 <!--Right Side Animated Developer Character-->
 <div>
   <img align="right" width="38%" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Developer Animation">
@@ -28,31 +26,24 @@
 
 ---
 
-<!--3D Rotating Tech Stack Globe + Current Focus & Projects (2-Column Table Layout)-->       
+<!--3D Rotating Tech Stack Globe + Current Focus & Projects (Larger Tech Globe)-->       
 <h2 align="center">🛠️ Tᴇᴄʜ Sᴛᴀᴄᴋ & Fᴇᴀᴛᴜʀᴇᴅ Wᴏʀᴋ 🛠️</h2> 
 
-<table width="100%">
-  <tr>
-    <td width="45%" align="center" valign="middle">
-      <img src="./tech-globe.gif" width="100%" alt="3D Rotating Tech Stack" />
-    </td>
-    <td width="55%" valign="top">
-      <h3>🚀 Current Learning & Focus</h3>
-      <ul>
-        <li>Deepening my knowledge in <b>Computer Vision (YOLO / OpenCV)</b> and real-time ALPR systems.</li>
-        <li>Building scalable full-stack web architectures with <b>Node.js, Express, React, and SQL Server</b>.</li>
-        <li>Creating cohesive visual identities, custom desktop themes, and UI/UX assets for open-source projects.</li>
-      </ul>
-      <h3>📌 Featured Projects</h3>
-      <ul>
-        <li><a href="https://github.com/kaveeshakalhara04/Zero_mobile_voice_controler">🎙️ <b>Zer0 Voice Controller:</b> Offline Android voice assistant powered by Vosk STT & Accessibility Services</a></li>
-        <li><a href="https://github.com/kaveeshakalhara04">🚦 <b>TRAFFIX CENTRAL:</b> Smart Traffic Management System with Vehicle ANPR & license demerit auditing</a></li>
-        <li><a href="https://github.com/kaveeshakalhara04">🅿️ <b>EAZYPARK:</b> IoT & Computer Vision Smart Parking System with Python ALPR & Kotlin Android App</a></li>
-        <li><a href="https://github.com/kaveeshakalhara04/cham-linux">🎨 <b>Cham Linux (UI & Brand Contributor):</b> Designed the official logo, custom wallpapers, and desktop visual theme</a></li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<img align="left" width="53%" src="./tech-globe.gif" alt="3D Rotating Tech Stack" />
+
+### 🚀 Current Learning & Focus
+- Deepening my knowledge in **Computer Vision (YOLO / OpenCV)** and real-time ALPR systems.
+- Building scalable full-stack web architectures with **Node.js, Express, React, and SQL Server**.
+- Creating cohesive visual identities, custom desktop themes, and UI/UX assets for open-source projects.
+
+### 📌 Featured Projects
+- [🎙️ **Zer0 Voice Controller:** Offline Android voice assistant powered by Vosk STT & Accessibility Services](https://github.com/kaveeshakalhara04/Zero_mobile_voice_controler)
+- [🚦 **TRAFFIX CENTRAL:** Smart Traffic Management System with Vehicle ANPR & license demerit auditing](https://github.com/kaveeshakalhara04)
+- [🅿️ **EAZYPARK:** IoT & Computer Vision Smart Parking System with Python ALPR & Kotlin Android App](https://github.com/kaveeshakalhara04)
+- [🏋️ **GymCare:** Desktop Gym Management System with automated BMI, workout & nutrition plan generation *(C# .NET, SQL Server)*](https://github.com/kaveeshakalhara04)
+- [🎨 **Cham Linux (UI & Brand Contributor):** Designed the official logo, custom wallpapers, and desktop visual theme](https://github.com/kaveeshakalhara04/cham-linux)
+
+<br clear="both" />
 <br />
 
 ---
