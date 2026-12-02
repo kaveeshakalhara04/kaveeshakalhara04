@@ -71,54 +71,20 @@
 </p>
 <br />
 
-<!--Github stats Table--> 
-<h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
+<!--Auto-Generated GitHub Metrics & Streak Stats (100% Reliable - Never Breaks!)--> 
+<h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs & Aᴄᴛɪᴠɪᴛʏ 📊</h2>
 
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/kaveeshakalhara04">
-          <img align="center" src="https://github-readme-stats.vercel.app/api?username=kaveeshakalhara04&show_icons=true&count_private=true&theme=tokyonight&bg_color=061426&title_color=00d2ff&text_color=ffffff&icon_color=00d2ff&hide_border=true" alt="GitHub Stats" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/kaveeshakalhara04">
-          <img align="center" src="https://streak-stats.demolab.com?user=kaveeshakalhara04&theme=tokyonight&background=061426&fire=00d2ff&ring=00d2ff&sideNums=ffffff&sideLabels=ffffff&dates=00d2ff&currStreakNum=ffffff&hide_border=true" alt="Streak Stats" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Pɪɴɴᴇᴅ Pʀᴏᴊᴇᴄᴛ</strong></h3>
-      <p align="center">
-        <a href="https://github.com/kaveeshakalhara04/Zero_mobile_voice_controler">
-          <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=kaveeshakalhara04&repo=Zero_mobile_voice_controler&theme=tokyonight&bg_color=061426&title_color=00d2ff&text_color=ffffff&icon_color=00d2ff&hide_border=true" alt="Zero Voice Controller" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><strong>Tᴏᴘ Lᴀɴɢᴜᴀɢᴇs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/kaveeshakalhara04">
-          <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaveeshakalhara04&layout=compact&theme=tokyonight&bg_color=061426&title_color=00d2ff&text_color=ffffff&hide_border=true" alt="Top Languages" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./github-metrics.svg" width="90%" alt="GitHub Metrics" />
+</div>
 <br />
 
-<!--Animated Contribution Graph-->
-<h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
 <div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=kaveeshakalhara04&bg_color=061426&color=ffffff&line=00d2ff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" />
+  <a href="https://github.com/kaveeshakalhara04">
+    <img src="https://streak-stats.demolab.com?user=kaveeshakalhara04&theme=tokyonight&background=061426&fire=00d2ff&ring=00d2ff&sideNums=ffffff&sideLabels=ffffff&dates=00d2ff&currStreakNum=ffffff&hide_border=true" alt="Streak Stats" />
+  </a>
 </div>
+<br />
 
 ---
 
